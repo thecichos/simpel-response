@@ -1,0 +1,19 @@
+{
+	"name": "thecichos/simple-response",
+	"authors": [
+		{
+			"name": "Jonas Nielsen",
+			"email": "thecichos@gmail.com"
+		}
+	],
+	"description": "A simple response class for PHP",
+	"autoload" : {
+		"psr-4" : { "SimpleResponse\\" : "_source/" }
+	},
+	"require": {
+		"php": "^8.3",
+		"ext-fileinfo": "*"
+	},
+	"license": "MIT",
+	"version": "1.0.0"
+}
